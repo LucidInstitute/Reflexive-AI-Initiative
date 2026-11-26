@@ -139,3 +139,12 @@ b, strong{font-weight:600;color:var(--ink);}
 .meta td{padding:7px 0;border-bottom:1px solid #DCEBE7;font-size:9.3pt;line-height:1.5;vertical-align:baseline;}
 .meta td:first-child{width:38mm;font-family:'IBM Plex Mono';font-weight:600;font-size:8pt;letter-spacing:.1em;text-transform:uppercase;color:var(--tealdk);line-height:1.5;}
 .hint{font-size:8.3pt;color:var(--muted);margin-top:8px;}
+/* ---- additions for bilingual (original + English) tables ---- */
+.rt.bi{table-layout:fixed;}
+.rt.bi td.en{color:var(--muted);}
+.rt td ul.b{margin:0;}
+.rt td ul.b>li{font-size:9pt;line-height:1.4;margin:3px 0;}
+.rt tr.theme td.de,.rt tr.theme td.en{font-weight:600;color:var(--ink,#0f2a33);}
+.rt tr.theme td{border-top:1px solid var(--cardline);background:#e3f4f1;}
+.hint.topnote{margin:2px 0 10px;}
+.rt td .sepline{border-top:1px dashed var(--cardline);margin:5px 0;}
