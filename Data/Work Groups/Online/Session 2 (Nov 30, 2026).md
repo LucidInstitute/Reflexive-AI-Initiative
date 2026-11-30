@@ -8,7 +8,7 @@
 | Informed consent | From all participants (available at Lucid Institute) |
 | Transcription by | Claude AI (Verified by Christiaan Verwijs) |
 | Anonymization by | Christiaan Verwijs |
-| Previous session | [Results of Session #1 (November 2, 2026)](https://github.com/LucidInstitute/Reflexive-AI-Initiative/blob/main/Data/Work%20Groups/Online/Session%201%20(November%202%2C%202026).md) |
+| Previous session | [Results of Session #1 (November 2, 2026)](https://github.com/LucidInstitute/Reflexive-AI-Initiative/blob/main/Data/Work%20Groups/Online/Session%201%20(Nov%202%2C%202026).md) |
 
 ## User Experience Fishbowl: "What does good governance look like in practice? What does it require? What makes it succeed or fail?"
 
