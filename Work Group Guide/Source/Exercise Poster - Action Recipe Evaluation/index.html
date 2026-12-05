@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reflexive AI · Action Recipe Evaluation (A2)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Sora:wght@100..800&family=IBM+Plex+Mono:wght@600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ---- A2 overrides and recipe evaluation additions (shared style.css stays unchanged) ---- */
+    @page {
+      size: 420mm 594mm;
+      margin: 0;
+    }
+
+    /* A2 portrait: 420 x 594 mm */
+    .page {
+      width: 420mm;
+      height: 594mm;
+      padding: 17mm 16mm 14mm 16mm;
+    }
+
+    .topbar {
+      height: 6mm;
+    }
+
+    .header {
+      gap: 14mm;
+      padding-bottom: 6mm;
+    }
+
+    .header .logo img {
+      height: 12mm;
+      margin-bottom: 5mm;
+    }
+
+    h1.hero {
+      font-size: 36pt;
+    }
+
+    .header .sub {
+      font-size: 12pt;
+      max-width: 210mm;
+      margin-top: 8px;
+    }
+
+    .metacard {
+      width: 140mm;
+      padding: 10px 14px;
+    }
+
+    .metacard .lbl {
+      font-size: 8.5pt;
+    }
+
+    .metacard .field+.field {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--cardline);
+    }
+
+    .metacard .box-s {
+      height: 12mm;
+    }
+
+    .metacard .box-l {
+      height: 22mm;
+    }
+
+    .notes {
+      margin-top: 5mm;
+      margin-bottom: 0;
+      gap: 10px;
+    }
+
+    .note {
+      padding: 8px 12px;
+      gap: 9px;
+    }
+
+    .note .txt {
+      font-size: 9.5pt;
+    }
+
+    /* action type strip */
+    .types {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin: 5mm 0;
+      padding: 9px 14px;
+      border: 1px solid var(--cardline);
+      border-radius: 12px;
+    }
+
+    .types .lbl {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 600;
+      font-size: 8.5pt;
+      letter-spacing: .13em;
+      color: var(--tealdk);
+      text-transform: uppercase;
+      margin-right: 4px;
+    }
+
+    .types .opt {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10.5pt;
+      color: var(--body);
+    }
+
+    .types .opt i {
+      width: 13px;
+      height: 13px;
+      border: 1.5px solid var(--ink);
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    .types .opt .line {
+      display: inline-block;
+      width: 32mm;
+      border-bottom: 1px solid var(--slate);
+      height: 12px;
+    }
+
+    /* evaluation grid */
+    /* six questions: Origin (wide) / Evidence (wide) / Prerequisites + Limits / Voices + Missing voices */
+    .grid.recipe {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: 1fr 1.15fr 1.45fr 1.45fr;
+      gap: 5mm;
+    }
+
+    .grid.recipe .wide {
+      grid-column: 1 / -1;
+    }
+
+    .quad {
+      padding: 12px 16px 14px 18px;
+      border-radius: 14px;
+    }
+
+    .quad::before {
+      top: 14px;
+      bottom: 14px;
+      width: 4px;
+    }
+
+    .quad .qhead {
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .qnum {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      font-size: 13pt;
+      margin-top: 2px;
+    }
+
+    .qicon {
+      width: 46px;
+      height: 46px;
+      border-radius: 11px;
+    }
+
+    .qicon svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .qeyebrow {
+      font-size: 8pt;
+    }
+
+    .qtitle {
+      font-size: 17pt;
+    }
+
+    .qprompts {
+      margin-top: 5px;
+      font-size: 10pt;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    .qprompts li {
+      list-style: none;
+      position: relative;
+      padding-left: 12px;
+    }
+
+    .qprompts li::before {
+      content: "";
+      position: absolute;
+      left: 1px;
+      top: 7px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--slate);
+    }
+
+    /* colour per question */
+    :root {
+      --violet: #6B52C2;
+      --cardline3: #D6CCF0;
+      --berry: #A83E66;
+    }
+
+    .quad.e1::before {
+      background: var(--teal);
+    }
+
+    .e1 .qnum {
+      background: var(--teal);
+      color: #fff;
+    }
+
+    .e1 .qicon {
+      background: #EAF6F3;
+      border: 1px solid var(--cardline);
+      color: var(--tealdk);
+    }
+
+    .quad.e2::before {
+      background: var(--blue);
+    }
+
+    .e2 .qnum {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .e2 .qicon {
+      background: #EEF0FB;
+      border: 1px solid var(--cardline2);
+      color: var(--blue);
+    }
+
+    .quad.e3::before {
+      background: var(--orange);
+    }
+
+    .e3 .qnum {
+      background: var(--orange);
+      color: #1c1300;
+    }
+
+    .e3 .qicon {
+      background: #FEF4E2;
+      border: 1px solid #F6D9A6;
+      color: #C77E12;
+    }
+
+    .quad.e4::before {
+      background: var(--berry);
+    }
+
+    .e4 .qnum {
+      background: var(--berry);
+      color: #fff;
+    }
+
+    .e4 .qicon {
+      background: #FBEDF2;
+      border: 1px solid #F0CBD8;
+      color: var(--berry);
+    }
+
+    .quad.e5::before {
+      background: var(--violet);
+    }
+
+    .e5 .qnum {
+      background: var(--violet);
+      color: #fff;
+    }
+
+    .e5 .qicon {
+      background: #F2EEFB;
+      border: 1px solid var(--cardline3);
+      color: var(--violet);
+    }
+
+    .quad.e6::before {
+      background: var(--tealdk);
+    }
+
+    .e6 .qnum {
+      background: var(--tealdk);
+      color: #fff;
+    }
+
+    .e6 .qicon {
+      background: #E7F1EF;
+      border: 1px solid var(--cardline);
+      color: var(--tealdk);
+    }
+
+    /* labelled writing areas inside a card */
+    .writing.split {
+      display: grid;
+      gap: 0 6mm;
+    }
+
+    .writing.cols2 {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .writing.rows2 {
+      grid-template-rows: 1fr 1fr;
+    }
+
+    .zone {
+      border-top: 1px dashed var(--slate);
+      padding-top: 5px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 600;
+      font-size: 8pt;
+      letter-spacing: .13em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .footer {
+      margin-top: 5mm;
+      padding-top: 4mm;
+      font-size: 9pt;
+    }
+
+    .cc span {
+      font-size: 7.5pt;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <!-- Signature colour bar -->
+    <div class="topbar"><span class="t"></span><span class="b"></span><span class="o"></span></div>
+
+    <!-- ---------- HEADER ---------- -->
+    <div class="header">
+      <div class="lead-col">
+        <div class="logo"><img src="logo.png" alt="Reflexive AI" /></div>
+        <h1 class="hero">Human-centered AI &mdash;<br><span class="g">Recipe Evaluation</span></h1>
+        <p class="sub">Look critically at your action recipe: where it comes from, what supports it, where its limits
+          are and whose voices it carries &mdash; so that others can judge whether and how to use it.</p>
+      </div>
+
+      <div class="metacard">
+        <div class="field">
+          <div class="lbl">// Theme</div>
+          <div class="box-s"></div>
+        </div>
+        <div class="field">
+          <div class="lbl">// Name of the action</div>
+          <div class="box-l"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------- NOTES FOR PARTICIPANTS ---------- -->
+    <div class="notes">
+      <div class="note">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z" />
+          </svg>
+        </div>
+        <div class="txt"><b>Write slowly and in capitals.</b> So we understand your reflection later.</div>
+      </div>
+      <div class="note">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <circle cx="12" cy="12" r="6" />
+            <circle cx="12" cy="12" r="2" />
+          </svg>
+        </div>
+        <div class="txt"><b>Be honest about gaps.</b> &ldquo;Not tried yet&rdquo; and &ldquo;we don&rsquo;t know&rdquo; are useful answers.</div>
+      </div>
+      <div class="note">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="10" rx="2" />
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+          </svg>
+        </div>
+        <div class="txt"><b>Keep it non-sensitive.</b> Avoid personal data and business-confidential information.</div>
+      </div>
+    </div>
+
+    <!-- ---------- MATURITY ---------- -->
+    <div class="types">
+      <span class="lbl">Tried out so far</span>
+      <span class="opt"><i></i>Not yet</span>
+      <span class="opt"><i></i>Parts of it</span>
+      <span class="opt"><i></i>The whole recipe, once</span>
+      <span class="opt"><i></i>The whole recipe, repeatedly</span>
+      <span class="opt"><i></i>Other: <span class="line"></span></span>
+    </div>
+
+    <!-- ---------- EVALUATION ---------- -->
+    <div class="grid recipe">
+
+      <!-- 1 · Origin -->
+      <div class="quad e1 wide">
+        <div class="qhead">
+          <div class="qnum">1</div>
+          <div>
+            <div class="qeyebrow">Origin</div>
+            <div class="qtitle">Out of which concrete situation and practical problem did this recipe emerge?</div>
+            <ul class="qprompts">
+              <li>Where and when did the problem show up, and who noticed it?</li>
+              <li>What made it a problem in everyday practice?</li>
+            </ul>
+          </div>
+          <div class="qicon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke="currentColor">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" /><circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+        </div>
+        <div class="writing"></div>
+      </div>
+
+      <!-- 2 · Grounding -->
+      <div class="quad e2 wide">
+        <div class="qhead">
+          <div class="qnum">2</div>
+          <div>
+            <div class="qeyebrow">Grounding</div>
+            <div class="qtitle">What experiences, observations or insights is it based on, and what (parts) have already been tried out?</div>
+            <ul class="qprompts">
+              <li>What happened when you tried it?</li>
+              <li>What is still only an idea or assumption?</li>
+            </ul>
+          </div>
+          <div class="qicon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke="currentColor">
+              <circle cx="11" cy="11" r="7" /><path d="M21 21l-5-5" />
+            </svg>
+          </div>
+        </div>
+        <div class="writing split cols2">
+          <div class="zone">Experiences, observations, insights</div>
+          <div class="zone">Already tried out (all or parts)</div>
+        </div>
+      </div>
+
+      <!-- 3 · Prerequisites -->
+      <div class="quad e3">
+        <div class="qhead">
+          <div class="qnum">3</div>
+          <div>
+            <div class="qeyebrow">Prerequisites</div>
+            <div class="qtitle">What prerequisites does its application require?</div>
+            <ul class="qprompts">
+              <li>i.e. time, competencies, resources, support, type of organization</li>
+            </ul>
+          </div>
+          <div class="qicon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke="currentColor">
+              <path d="M12 3l9 5-9 5-9-5z" /><path d="M3 13l9 5 9-5" />
+            </svg>
+          </div>
+        </div>
+        <div class="writing"></div>
+      </div>
+
+      <!-- 4 · Limits -->
+      <div class="quad e4">
+        <div class="qhead">
+          <div class="qnum">4</div>
+          <div>
+            <div class="qeyebrow">Limits</div>
+            <div class="qtitle">Under what conditions is the recipe unsuitable, or does it need to be adapted?</div>
+            <ul class="qprompts">
+              <li>In which contexts could it fail or cause harm?</li>
+            </ul>
+          </div>
+          <div class="qicon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke="currentColor">
+              <path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" /><path d="M12 9v4" /><path d="M12 17h.01" />
+            </svg>
+          </div>
+        </div>
+        <div class="writing"></div>
+      </div>
+
+      <!-- 5 · Perspectives -->
+      <div class="quad e5">
+        <div class="qhead">
+          <div class="qnum">5</div>
+          <div>
+            <div class="qeyebrow">Perspectives</div>
+            <div class="qtitle">Whose perspectives shaped the development, and who would be affected by its application?</div>
+            <ul class="qprompts">
+              <li>Name roles or groups, not individuals.</li>
+            </ul>
+          </div>
+          <div class="qicon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke="currentColor">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </div>
+        </div>
+        <div class="writing split rows2">
+          <div class="zone">Shaped its development</div>
+          <div class="zone">Affected by its application</div>
+        </div>
+      </div>
+
+      <!-- 6 · Missing voices -->
+      <div class="quad e6">
+        <div class="qhead">
+          <div class="qnum">6</div>
+          <div>
+            <div class="qeyebrow">Missing voices</div>
+            <div class="qtitle">Whose experiences are missing, especially of affected people with less power?</div>
+            <ul class="qprompts">
+              <li>What keeps their experiences from being heard?</li>
+            </ul>
+          </div>
+          <div class="qicon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke="currentColor">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M17 8l5 5" /><path d="M22 8l-5 5" />
+            </svg>
+          </div>
+        </div>
+        <div class="writing"></div>
+      </div>
+
+    </div>
+
+    <!-- ---------- FOOTER ---------- -->
+    <div class="footer">
+      <div class="brand">Reflexive AI Research Initiative &nbsp;·&nbsp; <b>Lucid Institute for Organizational
+          Science</b></div>
+      <div class="right">
+        <span><a href="https://reflexiveai.org">reflexiveai.org</a></span>
+        <span><a href="mailto:info@reflexiveai.org">info@reflexiveai.org</a></span>
+        <div class="cc"><span>CC BY-NC-SA 4.0</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
