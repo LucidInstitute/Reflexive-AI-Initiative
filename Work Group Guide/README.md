@@ -31,4 +31,4 @@ For session 2, it should also include links to the pre- and post-workgroup surve
 For session 3, it should also include links to the pre- and post-workgroup surveys:
 
 * [Pre-session 3 survey (a few days before the session)](https://tally.so/r/db0Lzr)
-* [Post-session 3 survey (a few days before the session)](https://tally.so/r/QoRgEY)
+* [Post-session 3 survey](https://tally.so/r/QoRgEY)
