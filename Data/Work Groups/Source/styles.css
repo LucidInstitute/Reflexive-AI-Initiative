@@ -141,3 +141,13 @@ b, strong{font-weight:600;color:var(--ink);}
 .hint{font-size:8.3pt;color:var(--muted);margin-top:8px;}
 /* question box under Premortem part labels (matches .note) */
 .partq{margin-top:6px;border:1px dashed var(--cardline);border-radius:12px;padding:10px 14px;background:var(--paper2);font-size:9pt;line-height:1.5;color:var(--muted);}
+
+/* --- additions for workgroup reports --- */
+.rt.bi{table-layout:fixed;}
+.rt td.en{color:var(--muted);}
+.rt td.fld{font-family:'IBM Plex Mono','PlexMono';font-weight:600;font-size:7.5pt;letter-spacing:.1em;text-transform:uppercase;color:var(--tealdk);line-height:1.5;}
+.rt ul.b > li{margin:2px 0;}
+.rt ul.b > li:before{top:7px;}
+.rname{font-family:'Sora';font-weight:700;font-size:12.5pt;line-height:1.3;color:var(--ink);letter-spacing:-0.01em;margin-top:2px;}
+.whycard .desc a{color:var(--icemint);}
+.meta a{color:var(--tealdk);}
