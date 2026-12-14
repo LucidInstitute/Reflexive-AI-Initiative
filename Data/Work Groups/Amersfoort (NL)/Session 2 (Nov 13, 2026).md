@@ -26,6 +26,7 @@
 | 8 | Wat mag absoluut niet? Waar mag het team beslissen? | What is absolutely not allowed? Where may the team decide? |
 | 9 | Hoe weten we of het gebruik van AI succesvol is? | How do we know whether the use of AI is successful? |
 | 10 | Hoe richten we de begeleiding in naar de toekomstige situatie met AI? | How do we set up the guidance towards the future situation with AI? |
+| 11 | So …<br>Who decides how far may AI-agents act alone and who answers for the result?<br>Who takes ownership? | So …<br>Who decides how far AI agents may act alone, and who answers for the result?<br>Who takes ownership? *(added in Session #3, December 11, 2026)* |
 
 ### Action recipe 1: Measurable guidance in AI adoption
 
@@ -149,6 +150,7 @@
 | 9 | Wat verwachten we van onze mensen in hun werk met AI (verantwoordelijkheid, human in the loop, …)? | What do we expect from our people in their work with AI (responsibility, human in the loop, …)? |
 | 10 | Wat gebeurt er met mensen die helemaal niets met AI doen? | What happens to people who do nothing at all with AI? |
 | 11 | Wat gebeurt er als een persoon het hele netwerk door een AI-gestuurde actie [openzet]? | What happens if one person [exposes] the entire network through an AI-driven action? |
+| 12 | Wat zijn vragen die een org moet beantwoorden om AI HC te houden | What are the questions an organization must answer to keep AI human-centered? *(added in Session #3, December 11, 2026)* |
 
 ### Action recipe 1: An AI tool that lets students and teachers set up their learning environment the way they want
 

@@ -1,12 +1,13 @@
-# Action recipe: Measurable guidance in AI adoption
+# Action recipe: Keep track of human relevancy
 
 | Field | Details |
 |---|---|
 | Theme | Direction & Control: Human Agency |
-| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Human Agency, recipe no. 1 |
+| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Human Agency, recipe no. 1; refined in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>); refined in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>) |
+| Previous name | Measurable guidance in AI adoption (Session #2) |
 | Template | Earlier action recipe poster (Type of action, Aim, People, Hypothesis, Steps, Success), before the 01–08 version |
-| Status | Draft – open fields: Type of action |
-| Last updated | November 13, 2026 |
+| Status | Draft – all fields filled in; evaluation open: Prerequisites, Limits, People affected by its application, Missing voices |
+| Last updated | December 11, 2026 |
 
 ## Questions addressed
 
@@ -20,85 +21,126 @@ From the question storming of this sub-group in Session #2 (matched during trans
 
 _Describe one concrete action an organization can take to keep AI human-centered and govern it properly — clearly enough that someone outside your group could pick it up._
 
-Measurable guidance in AI adoption
+Keep track of human relevancy
 
 ## Type of action
 
 _Awareness · Policy · Structure · Workflow · Training & skills · Tooling · Decision · Strategy · Other_
 
-_(not filled in)_
+Human agency means people keep the ability to make their own informed, autonomous decisions and keep meaningful control when AI systems are involved.
 
 ## 1 · Aim
 
 _What is the aim? Which undesirable outcome does it prevent? Which desirable outcome does it encourage?_
 
-- Define success metrics that focus on human-centered AI
-- Prevent: replacing humans by AI
-- Prevent: burnouts due to unclear expectations
-- Desire: an optimal balance between human + AI
+- Find ways to collaborate with AI so that humans stay and feel relevant and accountable
+- It will prevent:
+  - burnouts
+  - energy drains
+  - a lost feeling of relevance
+- It will enable:
+  - acceleration of work
+  - less repetitive work
+  - focus on work that needs humans
 
 ## 2 · People
 
 _Who needs to be involved? Who performs the action, and who decides? Who is affected, and how do they get a voice?_
 
-- Team responsible to define, management accountable
-- Affected: all
-- HR template
+- HR → coordinates
+- IT – provisioning tools → facilitates
+- Team leads → perform
+- C-level buy-in for human agency
 
 ## 3 · Hypothesis
 
 _What do we assume will happen? We assume that if we do or change ….., then ….. will happen. What are key assumptions that must hold for the action to work?_
 
-Better decisions at employee level.
+- Holistic overview vs. bottom-up implementation
+- Improve AI skills: training, knowledge
+- Act upon results – it is measurable
+- Shared vision, shared learning
+- Define metrics, redefine / adjust metrics
 
 ## 4 · Steps
 
 _What should happen to test the hypothesis? What are the concrete steps, and in what order? What is needed to make it happen (time, budget, tools, mandate)? When does it start?_
 
-Continuously measure points and adjust the organization.
-
-Possible metrics and points of attention:
-
-- Look beyond efficiency
-- Governance, legislation, alignment
-- Degree of AI use (percentages)
-- Budget spent: human salary, AI tokens
-- Efficiency
-- Appreciation: "I add value"
-- Satisfaction survey
-- Fun at work
-- Define a framework (set of agreements)
-- Balance between human focus and verification of AI
-- Number of experiments conducted
-- Relevance
-- Team health: burnout, sick leaves
-- Output vs. outcome
+- Continuous measurements, improvements, adjustments
+- Tools to measure and to integrate AI into day-to-day work
+- A mandate to use AI on data, the knowledge base, etc.; room for failure
+- Budget for tokens, alignment, training (+ time)
+- Define metrics to quantify human relevance
 
 ## 5 · Success
 
 _When is it successful? Which signals, indicators or evidence show it works? Who checks this, and how often?_
 
-- Continuous adjustment of the organization
-- Humans still appreciated for their (new) work
-- Framework implemented
-- Success is when your sense of meaning is moved to something else
+- When humans take ownership of tasks done by AI
+- When they feel pride in results built in collaboration with AI
+- When actions are taken based on the results of the metrics
+- Humans feel appreciated and relevant
 
-## Original wording
+## Evaluation
 
-The sub-group wrote this recipe in Dutch. The card text as transcribed:
+_From the Action Recipe Evaluation poster, Session #3 (December 11, 2026)._
 
-| Field | Original (Dutch) |
-|---|---|
-| Name of the action | Meetbare begeleiding in AI-adoptatie |
-| Type of action | _(not filled in)_ |
-| 1 · Aim | • Define success-metrics that focus on human-centered AI<br>• Prevent: replace humans by AI<br>• Prevent: burn-outs door onduidelijke verwachtingen<br>• Desire: optimaal balans tussen human + AI |
-| 2 · People | • Team responsible to define, Mgmt accountable<br>• Affected: all<br>• HR template |
-| 3 · Hypothesis | Better decisions op medewerkerniveau |
-| 4 · Steps | Continue meten van punten en bijsturen van de organisatie<br>Mogelijke metrics en aandachtspunten:<br>• Kijk verder dan efficiency<br>• Governance, wetgeving, alignment<br>• Mate van AI-use (%'ages)<br>• Budget spent: human salary, AI tokens<br>• Efficiëntie<br>• Waardering: "I add value"<br>• Tevredenheidsonderzoek<br>• Lol in werk<br>• Define a framework (set of agreements)<br>• Balance human focus vs. verification of AI<br>• # of experiments conducted<br>• Relevantie<br>• Team health: burnout, sick leaves<br>• Output vs. outcome |
-| 5 · Success | • Continue bijsturing van organisatie<br>• Human still appreciated for their (new) work<br>• Framework implemented<br>• Succes is wanneer je zingeving geplaatst wordt naar iets anders |
+### 1. Origin
+
+_Out of which concrete situation and practical problem did this recipe emerge? Where and when did the problem show up, and who noticed it?_
+
+- Daily talks about AI-produced products
+- Humans produce AI slop
+- "Black box" is easy to blame ☹
+
+### 2. Grounding
+
+_What experiences, observations or insights is it based on, and what (parts) have already been tried out?_
+
+- Unvalidated reports are sent on without being checked
+- An endless stream of documents
+- Drained colleagues, frustrations
+
+Already tried out:
+
+- Ignore, send back
+- Survey about relevance
+- New insights developed by AI that exceeded current expectations
+
+### 3. Prerequisites
+
+_What prerequisites does its application require? I.e. time, competencies, resources, support, type of organization._
+
+_(not filled in)_
+
+### 4. Limits
+
+_Under what conditions is the recipe unsuitable, or does it need to be adapted? In which contexts could it fail or cause harm?_
+
+_(not filled in)_
+
+### 5. Perspectives of those that created this recipe
+
+_Whose perspectives shaped the development? Roles or groups, not individuals._
+
+Team lead in organization IT
+
+### 6. People affected by its application
+
+_Who would be affected by its application?_
+
+_(not filled in)_
+
+### 7. Missing voices
+
+_Whose experiences are missing, especially of affected people with less power? What keeps their experiences from being heard?_
+
+_(not filled in)_
 
 ## Revision history
 
 | Date | Change | By |
 |---|---|---|
 | November 13, 2026 | Created during Session #2 of the Amersfoort (NL) work group | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
+| December 11, 2026 | Rewritten as V2 during Session #3 and renamed "Keep track of human relevancy"; evaluation added | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
+| December 11, 2026 | Rewritten as V2 during Session #3 and renamed "Keep track of human relevancy"; evaluation added | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |

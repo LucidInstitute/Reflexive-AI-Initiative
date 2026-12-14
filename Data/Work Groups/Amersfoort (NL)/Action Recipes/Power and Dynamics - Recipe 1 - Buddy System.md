@@ -3,10 +3,10 @@
 | Field | Details |
 |---|---|
 | Theme | Culture & Voice: Power & Dynamics |
-| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Power & Dynamics, recipe no. 1 |
+| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Power & Dynamics, recipe no. 1; reviewed in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>) |
 | Template | Earlier action recipe poster (Type of action, Aim, People, Hypothesis, Steps, Success), before the 01–08 version |
-| Status | Draft – all fields filled in |
-| Last updated | November 13, 2026 |
+| Status | Draft – all fields filled in; evaluation not yet filled in |
+| Last updated | December 11, 2026 |
 
 ## Questions addressed
 
@@ -71,6 +71,7 @@ _What should happen to test the hypothesis? What are the concrete steps, and in 
 - Personalize
 - Model choice
 - IAM: AI = human (no escalation of privileges)
+- HAIF _(sticky added in Session #3)_
 
 ## 5 · Success
 
@@ -78,6 +79,52 @@ _When is it successful? Which signals, indicators or evidence show it works? Who
 
 - Agent affection / dependence / satisfaction
 - Minimal privileges ⇒ earn autonomy
+
+## Evaluation
+
+_From the Action Recipe Evaluation poster, Session #3 (December 11, 2026)._ _The sub-group did not fill in an evaluation poster for this recipe._
+
+### 1. Origin
+
+_Out of which concrete situation and practical problem did this recipe emerge? Where and when did the problem show up, and who noticed it?_
+
+_(not filled in)_
+
+### 2. Grounding
+
+_What experiences, observations or insights is it based on, and what (parts) have already been tried out?_
+
+_(not filled in)_
+
+### 3. Prerequisites
+
+_What prerequisites does its application require? I.e. time, competencies, resources, support, type of organization._
+
+_(not filled in)_
+
+### 4. Limits
+
+_Under what conditions is the recipe unsuitable, or does it need to be adapted? In which contexts could it fail or cause harm?_
+
+_(not filled in)_
+
+### 5. Perspectives of those that created this recipe
+
+_Whose perspectives shaped the development? Roles or groups, not individuals._
+
+_(not filled in)_
+
+### 6. People affected by its application
+
+_Who would be affected by its application?_
+
+_(not filled in)_
+
+### 7. Missing voices
+
+_Whose experiences are missing, especially of affected people with less power? What keeps their experiences from being heard?_
+
+_(not filled in)_
 
 ## Original wording
 
@@ -90,7 +137,7 @@ The sub-group wrote this recipe in Dutch. The card text as transcribed:
 | 1 · Aim | Prevent:<br>• Loss of knowledge<br>• Quality of work<br>Encourage:<br>• Ownership & accountability<br>• Explainability & transparantie<br>• Learning |
 | 2 · People | Action: AI (do) + human (check)<br>Decide: human + delegatie AI<br>Human = primus inter pares<br>Voice = regulier zoals nu |
 | 3 · Hypothesis | → Autonomie bij mens<br>→ Mens wordt beoordeeld<br>→ Vrijheid van inzet |
-| 4 · Steps | → Provider + infra + tools<br>→ Training LLM + tools + knowledge ⇒ agentic AI<br>→ Kaders & richtlijnen voor gebruik<br>→ Personaliseren<br>→ Modelkeuze<br>→ IAM AI = human (geen escalatie van rechten) |
+| 4 · Steps | → Provider + infra + tools<br>→ Training LLM + tools + knowledge ⇒ agentic AI<br>→ Kaders & richtlijnen voor gebruik<br>→ Personaliseren<br>→ Modelkeuze<br>→ IAM AI = human (geen escalatie van rechten)<br>HAIF |
 | 5 · Success | → Agent affection / dependence / satisfaction<br>→ Minimale rechten ⇒ autonomie verdienen |
 
 ## Revision history
@@ -98,3 +145,4 @@ The sub-group wrote this recipe in Dutch. The card text as transcribed:
 | Date | Change | By |
 |---|---|---|
 | November 13, 2026 | Created during Session #2 of the Amersfoort (NL) work group | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
+| December 11, 2026 | Refined during Session #3 ("HAIF" added to the steps); evaluation not filled in | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |

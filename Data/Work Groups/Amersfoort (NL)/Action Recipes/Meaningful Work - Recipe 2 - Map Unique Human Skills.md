@@ -3,10 +3,10 @@
 | Field | Details |
 |---|---|
 | Theme | People & Work: Meaningful Work |
-| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Meaningful Work, recipe no. 2 |
+| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Meaningful Work, recipe no. 2; reviewed in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>) |
 | Template | Earlier action recipe poster (Type of action, Aim, People, Hypothesis, Steps, Success), before the 01–08 version |
-| Status | Draft – open fields: Type of action, 3 · Hypothesis, 5 · Success |
-| Last updated | November 13, 2026 |
+| Status | Draft – open fields: Type of action, 3 · Hypothesis, 5 · Success; evaluation not yet filled in |
+| Last updated | December 11, 2026 |
 
 ## Questions addressed
 
@@ -58,6 +58,52 @@ _When is it successful? Which signals, indicators or evidence show it works? Who
 
 _(not filled in)_
 
+## Evaluation
+
+_From the Action Recipe Evaluation poster, Session #3 (December 11, 2026)._ _The sub-group did not fill in an evaluation poster for this recipe._
+
+### 1. Origin
+
+_Out of which concrete situation and practical problem did this recipe emerge? Where and when did the problem show up, and who noticed it?_
+
+_(not filled in)_
+
+### 2. Grounding
+
+_What experiences, observations or insights is it based on, and what (parts) have already been tried out?_
+
+_(not filled in)_
+
+### 3. Prerequisites
+
+_What prerequisites does its application require? I.e. time, competencies, resources, support, type of organization._
+
+_(not filled in)_
+
+### 4. Limits
+
+_Under what conditions is the recipe unsuitable, or does it need to be adapted? In which contexts could it fail or cause harm?_
+
+_(not filled in)_
+
+### 5. Perspectives of those that created this recipe
+
+_Whose perspectives shaped the development? Roles or groups, not individuals._
+
+_(not filled in)_
+
+### 6. People affected by its application
+
+_Who would be affected by its application?_
+
+_(not filled in)_
+
+### 7. Missing voices
+
+_Whose experiences are missing, especially of affected people with less power? What keeps their experiences from being heard?_
+
+_(not filled in)_
+
 ## Original wording
 
 The sub-group wrote this recipe in Dutch. The card text as transcribed:
@@ -77,3 +123,4 @@ The sub-group wrote this recipe in Dutch. The card text as transcribed:
 | Date | Change | By |
 |---|---|---|
 | November 13, 2026 | Created during Session #2 of the Amersfoort (NL) work group | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
+| December 11, 2026 | Reviewed during Session #3; no changes; evaluation not filled in | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
