@@ -3,7 +3,7 @@
 | Field | Details |
 |---|---|
 | Theme | People & Work: Work Design |
-| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Work Design, recipe no. 1; refined in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>); refined in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>) |
+| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Work Design, recipe no. 1; refined in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>) |
 | Template | Earlier action recipe poster (Type of action, Aim, People, Hypothesis, Steps, Success), before the 01–08 version |
 | Status | Draft – open fields: Type of action |
 | Last updated | December 11, 2026 |
@@ -89,7 +89,7 @@ _When is it successful? Which signals, indicators or evidence show it works? Who
 
 ## Evaluation
 
-_From the Action Recipe Evaluation poster, Session #3 (December 11, 2026)._
+_From the Action Recipe Evaluation poster (Session #3)._
 
 ### 1. Origin
 
@@ -176,5 +176,4 @@ The sub-group wrote this recipe mostly in Dutch. The card text as transcribed:
 | Date | Change | By |
 |---|---|---|
 | November 13, 2026 | Created during Session #2 of the Amersfoort (NL) work group | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
-| December 11, 2026 | Refined during Session #3 (fields 1–3 rewritten in English; steps and success criteria added); evaluation added | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
 | December 11, 2026 | Refined during Session #3 (fields 1–3 rewritten in English; steps and success criteria added); evaluation added | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |

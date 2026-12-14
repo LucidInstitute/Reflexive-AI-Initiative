@@ -73,7 +73,7 @@ Work Happiness Index [annually]? HR?
 
 ## Evaluation
 
-_From the Action Recipe Evaluation poster, Session #3 (December 11, 2026)._
+_From the Action Recipe Evaluation poster (Session #3)._
 
 ### 1. Origin
 

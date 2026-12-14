@@ -65,7 +65,7 @@ Work happiness index ⇑
 
 ## Evaluation
 
-_From the Action Recipe Evaluation poster, Session #3 (December 11, 2026)._ _The sub-group did not fill in an evaluation poster for this recipe._
+_From the Action Recipe Evaluation poster (Session #3)._ _The sub-group did not fill in an evaluation poster for this recipe._
 
 ### 1. Origin
 

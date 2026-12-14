@@ -3,7 +3,7 @@
 | Field | Details |
 |---|---|
 | Theme | People & Work: Workforce & Learning |
-| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Workforce & Learning, recipe no. 1; refined in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>); refined in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>) |
+| Origin | [Reflexive AI Workgroup @ Amersfoort (NL) – Session #2 (November 13, 2026)](<../Session 2 (Nov 13, 2026).md>), sub-group Workforce & Learning, recipe no. 1; refined in [Reflexive AI Workgroup @ Amersfoort (NL) – Session #3 (December 11, 2026)](<../Session 3 (December 11, 2026).md>) |
 | Previous name | An AI tool with which students and teachers can set up their learning environment the way they want (Session #2) |
 | Template | Earlier action recipe poster (Type of action, Aim, People, Hypothesis, Steps, Success), before the 01–08 version |
 | Status | Draft – all fields filled in |
@@ -75,7 +75,7 @@ _When is it successful? Which signals, indicators or evidence show it works? Who
 
 ## Evaluation
 
-_From the Action Recipe Evaluation poster, Session #3 (December 11, 2026)._
+_From the Action Recipe Evaluation poster (Session #3)._
 
 ### 1. Origin
 
@@ -133,5 +133,4 @@ Parents?
 | Date | Change | By |
 |---|---|---|
 | November 13, 2026 | Created during Session #2 of the Amersfoort (NL) work group | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
-| December 11, 2026 | Reworked during Session #3 and renamed "Develop a human-centered AI tool for students & teachers"; evaluation added | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
 | December 11, 2026 | Reworked during Session #3 and renamed "Develop a human-centered AI tool for students & teachers"; evaluation added | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
