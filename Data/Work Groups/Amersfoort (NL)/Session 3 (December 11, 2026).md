@@ -10,9 +10,14 @@
 | Anonymization by | Christiaan Verwijs |
 | Previous session | [Results of Session #2 (November 13, 2026)](https://github.com/LucidInstitute/Reflexive-AI-Initiative/blob/main/Data/Work%20Groups/Amersfoort%20%28NL%29/Session%202%20%28Nov%2013%2C%202026%29.pdf) |
 
+> **Transcription conventions.** Ideas written on the same sticky are kept together in one row; if the sticky contained a list of items, they are shown as a bullet list. Items written directly on a poster are shown one row per item; sub-points marked with an arrow are shown as ↳ lines. Text in [square brackets] is a best guess for words that are partly covered or hard to decipher; [unreadable] marks text that could not be deciphered. Struck-through words are left out. Stickies added in this session to the Session #1 premortem and Session #2 question storming posters are included in the reports of those sessions. Recipes that did not change since Session #2 are included in full. Each recipe table ends with the questions from the Action Recipe Evaluation poster, below an EVALUATION divider; recipes without an evaluation poster show these fields as not filled in.
+
+
 ## Theme – Human Agency
 
 ### Action recipe 1 (V2): Keep track of human relevancy
+
+**Related questions (Session #2):** #2, #3, #9 · **Recipe file:** [Human Agency – Recipe 1](<Action Recipes/Human Agency - Recipe 1 - Measurable Guidance in AI Adoption.md>)
 
 | Field | Original | English |
 |---|---|---|
@@ -38,6 +43,8 @@
 
 ### Action recipe 1: Human-centered AI work design
 
+**Related questions (Session #2):** #1, #2 · **Recipe file:** [Work Design – Recipe 1](<Action Recipes/Work Design - Recipe 1 - AI Human-Centered Work Design.md>)
+
 | Field | Original | English |
 |---|---|---|
 | Theme | People & Work: Work Design | People & Work: Work Design |
@@ -62,6 +69,8 @@
 
 ### Action recipe 1: Define a bigger purpose
 
+**Related questions (Session #2):** #1 · **Recipe file:** [Meaningful Work – Recipe 1](<Action Recipes/Meaningful Work - Recipe 1 - Define a Bigger Purpose.md>)
+
 | Field | Original | English |
 |---|---|---|
 | Theme | People & Work: Meaningful Work | People & Work: Meaningful Work |
@@ -84,6 +93,8 @@
 
 ### Action recipe 2: Map unique human skills
 
+**Related questions (Session #2):** – · **Recipe file:** [Meaningful Work – Recipe 2](<Action Recipes/Meaningful Work - Recipe 2 - Map Unique Human Skills.md>)
+
 | Field | Original | English |
 |---|---|---|
 | Theme | People & Work: Meaningful Work | People & Work: Meaningful Work |
@@ -105,6 +116,8 @@
 | 7. Missing voices | _(not filled in)_ | _(not filled in)_ |
 
 ### Action recipe 3: Estimating work happiness after a planned AI change
+
+**Related questions (Session #2):** #1 · **Recipe file:** [Meaningful Work – Recipe 3](<Action Recipes/Meaningful Work - Recipe 3 - Estimating Work Happiness After a Planned AI Change.md>)
 
 | Field | Original | English |
 |---|---|---|
@@ -130,6 +143,8 @@
 
 ### Action recipe 1: Buddy system (accountability)
 
+**Related questions (Session #2):** #3, #4, #5, #6 · **Recipe file:** [Power and Dynamics – Recipe 1](<Action Recipes/Power and Dynamics - Recipe 1 - Buddy System.md>)
+
 | Field | Original | English |
 |---|---|---|
 | Theme | Culture & Voice: Power & Dynamics | Culture & Voice: Power & Dynamics |
@@ -152,6 +167,8 @@
 
 ### Action recipe 2: Power to the People
 
+**Related questions (Session #2):** #1, #5, #7 · **Recipe file:** [Power and Dynamics – Recipe 2](<Action Recipes/Power and Dynamics - Recipe 2 - Power to the People.md>)
+
 | Field | Original | English |
 |---|---|---|
 | Theme | Culture & Voice: Power & Dynamics | Culture & Voice: Power & Dynamics |
@@ -173,6 +190,8 @@
 | 7. Missing voices | _(not filled in)_ | _(not filled in)_ |
 
 ### Action recipe 3: Education & Awareness
+
+**Related questions (Session #2):** #8 · **Recipe file:** [Power and Dynamics – Recipe 3](<Action Recipes/Power and Dynamics - Recipe 3 - Education and Awareness.md>)
 
 | Field | Original | English |
 |---|---|---|
@@ -198,6 +217,8 @@
 
 ### Action recipe 1: Develop a human-centered AI tool for students & teachers
 
+**Related questions (Session #2):** #4, #8 · **Recipe file:** [Workforce and Learning – Recipe 1](<Action Recipes/Workforce and Learning - Recipe 1 - AI Tool for Setting Up Your Own Learning Environment.md>)
+
 | Field | Original | English |
 |---|---|---|
 | Theme | People & Work: Workforce & Learning | People & Work: Workforce & Learning |
@@ -220,6 +241,8 @@
 
 ### Action recipe 2: Evolve how personal development is assessed
 
+**Related questions (Session #2):** #1, #5, #10 · **Recipe file:** [Workforce and Learning – Recipe 2](<Action Recipes/Workforce and Learning - Recipe 2 - Evolve How Personal Development Is Assessed.md>)
+
 | Field | Original | English |
 |---|---|---|
 | Theme | People & Work: Workforce & Learning | People & Work: Workforce & Learning |
@@ -240,6 +263,32 @@
 | 5. Perspectives of those that created this recipe | _(not filled in)_ | _(not filled in)_ |
 | 6. People affected by its application | _(not filled in)_ | _(not filled in)_ |
 | 7. Missing voices | _(not filled in)_ | _(not filled in)_ |
+
+## Theme – Questioning Culture
+
+### Action recipe 1: Run a World Café to start the conversation
+
+**Recipe file:** [Questioning Culture – Recipe 1](<Action Recipes/Questioning Culture - Recipe 1 - Run a World Cafe to Start the Conversation.md>)
+
+| Field | Original | English |
+|---|---|---|
+| Theme | Culture & Voice: Questioning Culture | Culture & Voice: Questioning Culture |
+| Recipe no. | 1 | 1 |
+| Name of the action | Run a World Café to start the conversation | Run a World Café to start the conversation |
+| Type of action | Awareness | Awareness |
+| 1. Aim | Bring together the important stakeholders (or representatives) and collaboratively answer five important questions about what human-centered AI means in this organization | Bring together the important stakeholders (or representatives) and collaboratively answer five important questions about what human-centered AI means in this organization |
+| 2. People | • Management<br>• HR<br>• Employees<br>• Legal<br>• IT / heavy users<br>↳ Representatives, 8–20 people | • Management<br>• HR<br>• Employees<br>• Legal<br>• IT / heavy users<br>↳ Representatives, 8–20 people |
+| 3. Hypothesis | _(not filled in)_ | _(not filled in)_ |
+| 4. Steps | • Use premade invitation (to do: create this) → lower barriers<br>• Find guide @ reflexiveai.org<br>• Find 2 facilitators internally (with some facilitation skills)<br>• Schedule 2–3 hour block<br>• Run workshop<br>• After 2–4 weeks, follow up on follow-up actions<br>• Decide: transition into action research flow for core challenges → 3× work group session guides available @ reflexiveai.org | • Use a premade invitation (to do: create this) → lowers barriers<br>• Find the guide at reflexiveai.org<br>• Find 2 facilitators internally (with some facilitation skills)<br>• Schedule a 2–3 hour block<br>• Run the workshop<br>• After 2–4 weeks, follow up on the follow-up actions<br>• Decide: transition into an action research flow for core challenges → 3 work group session guides available at reflexiveai.org |
+| 5. Success | • World Café results in new insights & actions<br>• Actions are followed up | • The World Café results in new insights & actions<br>• Actions are followed up |
+| EVALUATION |  |  |
+| 1. Origin | • Unclear what HCAI is<br>• Unclear how to govern | • Unclear what human-centered AI (HCAI) is<br>• Unclear how to govern it |
+| 2. Grounding | • Timebox of 2 hours short<br>• Guide works well<br>• Lots of 15% solutions<br>• 'First time we discussed this'<br>• Can be hard to get buy-in<br>↳ Sometimes easier with external facilitators<br>Already tried out:<br>• Tried 6x | • A timebox of 2 hours is short<br>• The guide works well<br>• Lots of 15% solutions<br>• 'First time we discussed this'<br>• Can be hard to get buy-in<br>↳ Sometimes easier with external facilitators<br>Already tried out:<br>• Tried 6 times |
+| 3. Prerequisites | • Good pitch / invitation<br>• 2–3 hours<br>• 8–20 participants<br>• Follow-up; turn conversation into action<br>• People with decision authority | • A good pitch / invitation<br>• 2–3 hours<br>• 8–20 participants<br>• Follow-up: turn the conversation into action<br>• People with decision authority |
+| 4. Limits | • Virtual is hard<br>• Harm: only skeptical people are included<br>• < 8 mensen<br>↳ Andere guide<br>• Large power distance | • Virtual is hard<br>• Harm: only skeptical people are included<br>• Fewer than 8 people<br>↳ Use a different guide<br>• Large power distance |
+| 5. Perspectives of those that created this recipe | • HCAI academics<br>• People skeptical of AI | • HCAI academics<br>• People skeptical of AI |
+| 6. People affected by its application | _(not filled in)_ | _(not filled in)_ |
+| 7. Missing voices | • People negatively affected by AI<br>• 'Lower' education | • People negatively affected by AI<br>• People with 'lower' education |
 
 ## What, So What, Now What
 
