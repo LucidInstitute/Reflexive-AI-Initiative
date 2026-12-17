@@ -2,7 +2,7 @@
 
 | Field | Details |
 |---|---|
-| Facilitators | Theresa Fahn & Hagen Urmetzer  |
+| Facilitators | Theresa fehn & Hagen Urmetzer  |
 | Date | November, 2026 |
 | Participants | 13 (including 2 facilitators) |
 | Company type | Business Services |
