@@ -14,6 +14,7 @@
 
 > **Transcription conventions.** Ideas written on the same sticky are kept together in one row; if the sticky contained a list of items, they are shown as a bullet list. Votes are dots counted from the photos. In Station 5, stickies were grouped under headings written on the board; the heading is given as a note in the English column. "MA" is the German abbreviation for "Mitarbeitende" (employees); "BR" for "Betriebsrat" (works council).
 
+
 ## Impromptu Networking: "What does human-centered AI look like for you? How does this relate to your work or this organization?"
 
 | Response ID | Original | English |
