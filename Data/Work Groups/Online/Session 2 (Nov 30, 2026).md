@@ -99,7 +99,7 @@ Insights captured from the inner circle, including from the Q&A.
 
 ### Action recipe 1: _(no name given)_
 
-**Related questions:** #1 · **Recipe file:** [Workforce & Learning – Recipe 1](<Action Recipes/Workforce and Learning - Recipe 1.md>)
+**Related questions:** #1 · **Recipe file:** [Workforce & Learning – Recipe 1](<Action Recipes/Workforce and Learning - Recipe 1 - Motivation Check-ins.md>)
 
 | Field | English |
 |---|---|
@@ -115,7 +115,7 @@ Insights captured from the inner circle, including from the Q&A.
 
 ### Action recipe 2: _(no name given)_
 
-**Related questions:** #2, #3 · **Recipe file:** [Workforce & Learning – Recipe 2](<Action Recipes/Workforce and Learning - Recipe 2.md>)
+**Related questions:** #2, #3 · **Recipe file:** [Workforce & Learning – Recipe 2](<Action Recipes/Workforce and Learning - Recipe 2 - Addressing Fear and Deskilling.md>)
 
 | Field | English |
 |---|---|

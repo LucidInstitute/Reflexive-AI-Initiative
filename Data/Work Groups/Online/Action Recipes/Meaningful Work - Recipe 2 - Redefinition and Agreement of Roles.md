@@ -3,9 +3,9 @@
 | Field | Details |
 |---|---|
 | Theme | People & Work: Meaningful Work |
-| Origin | [Reflexive AI Workgroup @ Online – Session #2 (November 30, 2026)](<../Session 2 (November 30, 2026).md>), sub-group 1, recipe no. 2 |
-| Status | Draft – open fields: 05, 06, 07, 08 |
-| Last updated | November 30, 2026 |
+| Origin | [Reflexive AI Workgroup @ Online – Session #2 (November 30, 2026)](<../Session 2 (Nov 30, 2026).md>), sub-group 1, recipe no. 2; reviewed in [Reflexive AI Workgroup @ Online – Session #3 (December 21, 2026)](<../Session 3 (Dec 21, 2026).md>) |
+| Status | Draft – open fields: 05, 06, 07, 08; evaluation not yet filled in |
+| Last updated | December 21, 2026 |
 
 ## Questions addressed
 
@@ -79,3 +79,4 @@ _(not filled in)_
 | Date | Change | By |
 |---|---|---|
 | November 30, 2026 | Created during Session #2 of the online work group | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
+| December 21, 2026 | Reviewed during Session #3; no changes; evaluation not filled in | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |

@@ -1,11 +1,11 @@
-# Action recipe: (no name given)
+# Action recipe: Motivation check-ins
 
 | Field | Details |
 |---|---|
 | Theme | People & Work: Workforce & Learning |
-| Origin | [Reflexive AI Workgroup @ Online – Session #2 (November 30, 2026)](<../Session 2 (November 30, 2026).md>), sub-group 2, recipe no. 1 |
-| Status | Draft – open fields: 01, 02, 08 |
-| Last updated | November 30, 2026 |
+| Origin | [Reflexive AI Workgroup @ Online – Session #2 (November 30, 2026)](<../Session 2 (Nov 30, 2026).md>), sub-group 2, recipe no. 1; reviewed in [Reflexive AI Workgroup @ Online – Session #3 (December 21, 2026)](<../Session 3 (Dec 21, 2026).md>) |
+| Status | Draft – open fields: 02, 08; evaluation not yet filled in |
+| Last updated | December 21, 2026 |
 
 ## Questions addressed
 
@@ -17,7 +17,7 @@ From the question storming of this sub-group in Session #2 (matched during trans
 
 _Give the action a short, memorable name._
 
-_(not filled in)_
+Motivation check-ins *(name suggested during transcription in Session #3; the sub-group gave no name)*
 
 ## 02 · What is the action?
 
@@ -73,3 +73,4 @@ _(not filled in)_
 | Date | Change | By |
 |---|---|---|
 | November 30, 2026 | Created during Session #2 of the online work group | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
+| December 21, 2026 | Reviewed during Session #3; no changes by the sub-group; name suggested during transcription; evaluation not filled in | Sub-group participants (transcribed by Claude AI, verified by Christiaan Verwijs) |
