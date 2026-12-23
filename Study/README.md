@@ -54,6 +54,15 @@ Because facilitation of work groups may require in-the-moment adjustments to fac
 - The facilitators will "whisper out loud" about adjustments they feel must be made. This allows participants to understand the reasoning and contribute ideas.
 - The facilitators will document deviations from the initial guide with a reasoning in their log.
 
+### Survey measures
+Work group participants complete pre- and post-session surveys containing:
+- Open questions about the actions taken between sessions
+- Change readiness scale (developed for this study)
+- Workshop Appraisal Scale (WASC), often used to evaluate action research
+- AI literacy scale (PAILQ-6)
+- AI Attitude Scale (AIAS)
+- Demographics (age group, gender, role)
+
 ### Anonymization procedure
 - The facilitators of the session anonymizes and scrubs any sensitive information in the World Cafe outcomes before sharing it with the coordination team of the research initiative.
 - The coordination team of the research initiative will verify anonymization was properly performed, and reach out to the facilitator in case of questions.
@@ -61,6 +70,13 @@ Because facilitation of work groups may require in-the-moment adjustments to fac
 
 ## World cafes to collect insights from companies
 An important source of data are the **world cafes**. These provide an opportunity to draw in more experience and knowledge from a variety of organizational contexts. Each world cafe is facilitated by someone in that organization. To ensure consistency, each facilitator will participate in a training call (online) and receive a [standardized facilitation guide](https://github.com/LucidInstitute/Reflexive-AI-Initiative/blob/main/World%20Cafe%20Facilitation%20Guide/World%20Cafe%20Facilitation%20Guide.pdf) and [informed consent protocol](https://github.com/LucidInstitute/Reflexive-AI-Initiative/blob/main/World%20Cafe%20Facilitation%20Guide/Informed%20Consent%20Form.pdf). This facilitator invites 8-20 relevant participants. During the world cafe, participants from the organization collaboratively answer five reflective questions about AI adoption, the opportunities and risks and what can be done to ensure human-centered AI within their organization.
+
+### Survey measures
+World Cafe participants are invited to complete a survey containing:
+- Host neutrality scale (4 items), a methodological check that table hosts did not steer participants in a particular direction
+- AI literacy scale (PAILQ-6)
+- AI Attitude Scale (AIAS)
+- Demographics (age group, gender, role)
 
 ### Anonymization procedure
 - The facilitators of the session anonymizes and scrubs any sensitive information in the World Cafe outcomes before sharing it with the coordination team of the research initiative.
